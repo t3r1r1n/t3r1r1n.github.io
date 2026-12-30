@@ -107,3 +107,14 @@
 
 /* Individual and household priority ranking */
 .individual-rankings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}.individual-ranking-card,.household-ranking-card{background:#f8f9f5;border:1px solid #e0e6dc;border-radius:14px;padding:16px;min-width:0}.household-ranking-card{margin-top:16px;background:#f5f7f2}.ranking-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.ranking-card-head h3{font-size:15px;margin:0}.ranking-card-head span{font-size:11px;color:#77816f;font-weight:650}@media(max-width:700px){.individual-rankings{grid-template-columns:1fr}}
+
+/* Collapsible priority ranking panels */
+.ranking-page details>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none}
+.ranking-page details>summary::-webkit-details-marker{display:none}
+.ranking-page details>summary::after{content:"＋";font-weight:700;color:var(--muted,#66745f);margin-left:8px}
+.ranking-page details[open]>summary::after{content:"−"}
+.ranking-page .combined-ranking{margin:18px 0 22px;padding:16px;border:1px solid var(--line,#e3e8df);border-radius:16px;background:#f7f9f5}
+.ranking-page .combined-ranking>p{margin:12px 0}
+.ranking-page .individual-ranking-card{padding:14px;border:1px solid var(--line,#e3e8df);border-radius:14px;background:#fff}
+.ranking-page .individual-ranking-card[open] .ranking-card-head{margin-bottom:10px}
+.ranking-page .ranking-card-head h3{margin:0}
