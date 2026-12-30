@@ -99,3 +99,7 @@
 
 /* Clear, prominent payment status toggle for one-time expenses */
 .payment-toggle{display:flex;align-items:center;gap:13px;padding:13px 15px;border:1px solid #d9ded4;border-radius:12px;background:#f8f9f6;cursor:pointer;min-height:66px}.payment-toggle input{position:absolute;opacity:0;width:1px;height:1px}.payment-switch{position:relative;display:inline-block;flex:0 0 48px;width:48px;height:28px;border-radius:20px;background:#c8cdc4;transition:background .18s}.payment-switch:after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:white;box-shadow:0 1px 3px #0003;transition:transform .18s}.payment-toggle.is-paid{border-color:#9bb99a;background:#eff6ed}.payment-toggle.is-paid .payment-switch{background:#426b3e}.payment-toggle.is-paid .payment-switch:after{transform:translateX(20px)}.payment-toggle-copy{display:flex;flex-direction:column;gap:3px}.payment-toggle-copy strong{font-size:14px;color:#30382e}.payment-toggle-copy small{font-size:11px;color:#777f73}.payment-toggle:focus-within{outline:2px solid #718b68;outline-offset:2px}
+
+
+/* Consumable purchase logging */
+.purchase-today-button{justify-self:start;background:#eaf2e7;color:#315b31;border:1px solid #b7cbb0;border-radius:9px;padding:10px 14px;font-size:12px;font-weight:800;cursor:pointer}.purchase-today-button:hover{background:#dcebd8}.field-hint{font-size:11px;color:#78806e;line-height:1.45}.last-purchase-date{color:#68745f!important;font-weight:650}.tracked-main{align-items:flex-start}
