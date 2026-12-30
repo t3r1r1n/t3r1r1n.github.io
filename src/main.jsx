@@ -7,7 +7,7 @@ const money=n=>n==null?"—":new Intl.NumberFormat("en-PH",{style:"currency",cur
 const kinds={durable:"Durable goods",consumable:"Consumables",one_time_expense:"One-time expenses"};
 const consumableGroups=["Kitchen","Car","Toiletries","Cleaning","Laundry","Health","Pets","Other"];
 const rooms=["Masters Bedroom","2F Bedroom 1","2F Bedroom 2","GF Bedroom","Masters CR","2F CR","GF CR","Kitchen","Living Room","Dining Room","Garage","Utility Area","Balcony"];
-const roomGroups=[{name:"Second floor (2F)",rows:[{name:"Bedrooms",rooms:["Masters Bedroom","2F Bedroom 1","2F Bedroom 2"]},{name:"Bathrooms",rooms:["Masters CR","2F CR"]},{name:"Balcony",rooms:["Balcony"]}]},{name:"Ground floor (GF)",rows:[{name:"Bedrooms and common / service areas",rooms:["GF Bedroom","GF CR","Living Room","Dining Room","Kitchen"]}]},{name:"Outside",rows:[{name:"Outside",rooms:["Garage","Utility Area"]}]}];
+const roomGroups=[{name:"Second floor (2F)",rows:[{name:"Bedrooms",rooms:["Masters Bedroom","2F Bedroom 1","2F Bedroom 2"]},{name:"Bathrooms",rooms:["Masters CR","2F CR"]},{name:"Balcony",rooms:["Balcony"]}]},{name:"Ground floor (GF)",rows:[{name:"Bedrooms and common / service areas",rooms:["GF Bedroom","GF CR"]},{name:"Common areas",rooms:["Living Room","Dining Room","Kitchen"]}]},{name:"Outside",rows:[{name:"Outside",rooms:["Garage","Utility Area"]}]}];
 const blank={name:"",category_id:"",item_kind:"durable",estimated_price:"",actual_price:"",brand:"",seller:"",room:"",ownership_status:"not_owned",paid:false,bought:false,quantity_in_inventory:0,replenishment_due:"",replenishment_frequency:"",custom_frequency:"",consumable_group:"Other"};
 function recommendedReplenishmentDate(item){
  if(!item.last_purchased_at)return null;
