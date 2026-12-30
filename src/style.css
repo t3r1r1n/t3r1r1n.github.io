@@ -59,3 +59,10 @@
 
 /* Assessment choices use native controlled radio inputs styled as accessible choice buttons */
 .designation{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;user-select:none;min-width:48px}.designation input[type="radio"]{position:absolute;opacity:0;width:1px;height:1px;margin:0;pointer-events:none}.designation:has(input:checked){outline:2px solid currentColor;outline-offset:1px;box-shadow:inset 0 0 0 1px currentColor}.designation:focus-within{outline:2px solid currentColor;outline-offset:2px}
+
+/* Strong selected-state contrast for object ownership controls */
+.object-status-toggle{transition:background .15s ease,color .15s ease,border-color .15s ease,box-shadow .15s ease}
+.object-status-toggle.owned.selected{background:#24733a!important;color:#fff!important;border:2px solid #175629!important;box-shadow:0 0 0 2px #c5e5c9;font-weight:900}
+.object-status-toggle.purchased.selected{background:#205f9e!important;color:#fff!important;border:2px solid #164675!important;box-shadow:0 0 0 2px #c8dcf3;font-weight:900}
+.object-status-toggle.planned.selected{background:#a96a00!important;color:#fff!important;border:2px solid #7e4e00!important;box-shadow:0 0 0 2px #f2dfb5;font-weight:900}
+.object-status-toggle.not_owned.selected{background:#566252!important;color:#fff!important;border:2px solid #35412f!important;box-shadow:0 0 0 2px #d7ddd3;font-weight:900}
