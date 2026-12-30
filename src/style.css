@@ -82,3 +82,7 @@
 .assessment-undo-button{background:#f0f1ed!important;color:#596354!important;border:1px solid #d7ddd2!important}
 .assessment-undo-button:hover:not(:disabled){background:#e4e9e0!important;border-color:#aebba9!important}
 @media(max-width:600px){.assessment-submit-actions{width:100%}.assessment-submit-actions button{flex:1}}
+
+.assessment-progress.is-complete .progress-track{background:#dcebdc;box-shadow:inset 0 0 0 1px #a8cba9}
+.assessment-progress.is-complete .progress-track i{background:#27834a!important}
+.progress-complete-check{display:inline-flex;align-items:center;gap:4px;margin-left:7px;padding:3px 8px;border-radius:999px;background:#e0f2e5;color:#176b38;font-size:10px;font-weight:800;letter-spacing:.03em}
