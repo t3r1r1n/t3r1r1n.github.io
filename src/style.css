@@ -66,3 +66,8 @@
 .object-status-toggle.purchased.selected{background:#205f9e!important;color:#fff!important;border:2px solid #164675!important;box-shadow:0 0 0 2px #c8dcf3;font-weight:900}
 .object-status-toggle.planned.selected{background:#a96a00!important;color:#fff!important;border:2px solid #7e4e00!important;box-shadow:0 0 0 2px #f2dfb5;font-weight:900}
 .object-status-toggle.not_owned.selected{background:#566252!important;color:#fff!important;border:2px solid #35412f!important;box-shadow:0 0 0 2px #d7ddd3;font-weight:900}
+
+.assessment-owned-button{border:1px solid #78b887;background:#e3f3e6;color:#205f31;border-radius:8px;padding:8px 10px;min-height:34px;font-size:10px;font-weight:900;letter-spacing:.03em;cursor:pointer;white-space:nowrap}
+.assessment-owned-button:hover,.assessment-owned-button:focus-visible{background:#24733a;color:#fff;border-color:#175629;outline:2px solid #b9dfc0;outline-offset:2px}
+.designation-buttons{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap}
+@media(max-width:600px){.designation-buttons{justify-content:flex-start}.assessment-owned-button{font-size:9px;padding:7px 8px}}
