@@ -86,3 +86,12 @@
 .assessment-progress.is-complete .progress-track{background:#dcebdc;box-shadow:inset 0 0 0 1px #a8cba9}
 .assessment-progress.is-complete .progress-track i{background:#27834a!important}
 .progress-complete-check{display:inline-flex;align-items:center;gap:4px;margin-left:7px;padding:3px 8px;border-radius:999px;background:#e0f2e5;color:#176b38;font-size:10px;font-weight:800;letter-spacing:.03em}
+
+.compare-member-progress{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0 8px}
+.compare-member-card{padding:11px 13px;border:1px solid var(--line,#e2e7de);border-radius:12px;background:#fff}
+.compare-member-card>div:first-child{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:12px}
+.compare-member-card strong{color:var(--ink,#30372e)}
+.compare-member-card b{color:var(--muted,#7d8779);font-variant-numeric:tabular-nums;white-space:nowrap}
+.compare-member-track{height:7px;margin-top:9px;border-radius:99px;background:#e9ede6;overflow:hidden}
+.compare-member-track i{display:block;height:100%;border-radius:inherit;background:#66865f;transition:width .2s ease}
+@media(max-width:620px){.compare-member-progress{grid-template-columns:1fr}}
