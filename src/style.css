@@ -130,3 +130,6 @@
 
 /* Defer an adaptive-comparison item to next year's shopping tier */
 .choice-option{display:flex;flex-direction:column;gap:8px;min-width:0}.choice-option .choicecard{width:100%;height:100%}.defer-next-year{align-self:stretch;border:1px solid #dce3d8;border-radius:9px;padding:9px 10px;background:#f7f9f5;color:#66745f;font-size:11px;font-weight:750;cursor:pointer}.defer-next-year:hover{background:#edf2e9;border-color:#bdcbb7}.defer-next-year:disabled{opacity:.55;cursor:not-allowed}
+
+/* Editable shopping allocation percentages */
+.allocation-input{display:flex;align-items:center;gap:5px;color:#68745f;font-weight:800}.allocation-input input{width:66px;padding:7px 8px;border:1px solid #d9e1d5;border-radius:8px;background:#fff;color:#30382e;font:inherit;text-align:right}.allocation-total{font-size:12px;font-weight:800;text-align:right;padding:9px 0}.allocation-total.valid{color:#52744e}.allocation-total.invalid{color:#b34b3e}.shopping-allocation>button{margin-top:8px}
