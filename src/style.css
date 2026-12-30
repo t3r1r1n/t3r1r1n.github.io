@@ -152,3 +152,5 @@
 .shopping-flexibility{display:flex;flex-direction:column;gap:6px;min-width:190px}.shopping-flexibility-controls{display:flex;align-items:center;gap:6px}.shopping-flexibility-controls select{max-width:145px}.shopping-flexibility-controls input{min-width:70px;max-width:115px}.shopping-flexibility>small{font-size:10px;color:#78816f}
 
 .assessment-reset-button{margin-left:auto}.assessment-pagehead{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.assessment-pending-badge{display:inline-block;font-size:.58em;vertical-align:middle;padding:4px 9px;border-radius:20px;background:#e9eee9;color:#285b43;font-weight:650;margin-left:8px}
+
+.object-header-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.object-header-actions .group-open-button{background:#dce9f4;color:#214e70;border:1px solid #b9d0e2}.nav-pending-assess{background:#e4f1e8!important;color:#205c3a!important;border-color:#b8d9c3!important}.nav-pending-resolve{background:#fff0dc!important;color:#8a4e12!important;border-color:#e8c58d!important}.comparison-group-dialog{width:min(620px,94vw);max-height:88vh;overflow:auto}
