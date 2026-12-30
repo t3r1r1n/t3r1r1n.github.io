@@ -133,3 +133,6 @@
 
 /* Editable shopping allocation percentages */
 .allocation-input{display:flex;align-items:center;gap:5px;color:#68745f;font-weight:800}.allocation-input input{width:66px;padding:7px 8px;border:1px solid #d9e1d5;border-radius:8px;background:#fff;color:#30382e;font:inherit;text-align:right}.allocation-total{font-size:12px;font-weight:800;text-align:right;padding:9px 0}.allocation-total.valid{color:#52744e}.allocation-total.invalid{color:#b34b3e}.shopping-allocation>button{margin-top:8px}
+
+/* Staged adaptive comparison controls */
+.comparison-stage-controls{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0;padding:14px;border:1px solid #e0e6dc;border-radius:12px;background:#f8faf7}.comparison-stage-controls label{display:flex;flex-direction:column;gap:6px;min-width:180px;flex:1;font-size:11px;font-weight:750;color:#68745f}.comparison-stage-controls select{width:100%;padding:9px 10px;border:1px solid #d9e1d5;border-radius:8px;background:#fff;color:#30382e;font:inherit;font-size:12px}
