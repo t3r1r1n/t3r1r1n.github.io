@@ -223,3 +223,15 @@
   .compare-item-actions button{font-size:10px;padding:8px 5px}
   .compare-action-row button{font-size:11px}
 }
+
+
+/* Shopping List refinements and export controls */
+.shopping-allocation{margin:18px 0;padding:12px 14px;border:1px solid #e0e6dc;border-radius:12px;background:#fafbf8}
+.shopping-allocation>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none}
+.shopping-allocation>summary::-webkit-details-marker{display:none}
+.shopping-allocation>summary:after{content:"＋";font-weight:800;color:#66745f}
+.shopping-allocation[open]>summary:after{content:"−"}
+.shopping-allocation>summary h3{margin:0;font-size:14px}
+.shopping-export-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:12px 0 18px}
+.shopping-export-actions>strong{font-size:12px;margin-right:4px}
+.shopping-export-actions button{font-size:11px;padding:9px 12px}
