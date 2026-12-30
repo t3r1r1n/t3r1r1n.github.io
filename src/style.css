@@ -71,3 +71,9 @@
 .assessment-owned-button:hover,.assessment-owned-button:focus-visible{background:#24733a;color:#fff;border-color:#175629;outline:2px solid #b9dfc0;outline-offset:2px}
 .designation-buttons{display:flex;align-items:center;justify-content:flex-end;gap:6px;flex-wrap:wrap}
 @media(max-width:600px){.designation-buttons{justify-content:flex-start}.assessment-owned-button{font-size:9px;padding:7px 8px}}
+
+/* Keep the quick OWNED action visually separate from assessment choices. */
+.designation-buttons{column-gap:7px}
+.assessment-owned-button{margin-right:14px;min-height:28px;padding:5px 8px;border:1px solid #d5dbd1;background:#f0f2ee;color:#687365;border-radius:7px;font-size:9px;letter-spacing:.02em}
+.assessment-owned-button:hover,.assessment-owned-button:focus-visible{background:#dfe8dc;color:#405b40;border-color:#aebda9;outline:2px solid #d5e0d1;outline-offset:2px}
+@media(max-width:600px){.assessment-owned-button{margin-right:12px;min-height:27px;padding:5px 7px}}
