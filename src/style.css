@@ -37,3 +37,6 @@
 
 /* Ownership status colors */
 .status.owned{background:#e2f0df;color:#285c2d;border:1px solid #b9d8b5;font-weight:750}.status.purchased{background:#e8eff8;color:#315b89;border:1px solid #c7d8ec;font-weight:700}
+
+/* Give object names a dedicated readable column in room assignment */
+.unassigned-list>div{display:grid;grid-template-columns:minmax(220px,0.8fr) minmax(0,2fr);align-items:start;column-gap:22px;row-gap:10px;padding:16px}.unassigned-list .unassigned-check{min-width:0;flex:initial;align-items:flex-start;gap:12px;padding:3px 0}.unassigned-list .unassigned-check>span{min-width:0;flex:1;overflow-wrap:anywhere;gap:6px}.unassigned-list .unassigned-check b{font-size:14px;line-height:1.45;font-weight:750;color:#283329}.unassigned-list .unassigned-check small{font-size:11px;line-height:1.4;color:#737d70}.unassigned-list>div>.individual-room-choices{min-width:0;flex:initial;margin:0}.individual-room-group>small{font-size:10px;letter-spacing:.035em}.individual-room-button{font-size:11px;min-height:34px;padding:6px 10px}@media(max-width:850px){.unassigned-list>div{grid-template-columns:minmax(0,1fr);gap:12px}.unassigned-list>div>.individual-room-choices{margin-left:28px}}
