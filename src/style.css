@@ -103,3 +103,7 @@
 
 /* Consumable purchase logging */
 .purchase-today-button{justify-self:start;background:#eaf2e7;color:#315b31;border:1px solid #b7cbb0;border-radius:9px;padding:10px 14px;font-size:12px;font-weight:800;cursor:pointer}.purchase-today-button:hover{background:#dcebd8}.field-hint{font-size:11px;color:#78806e;line-height:1.45}.last-purchase-date{color:#68745f!important;font-weight:650}.tracked-main{align-items:flex-start}
+
+
+/* Individual and household priority ranking */
+.individual-rankings{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0}.individual-ranking-card,.household-ranking-card{background:#f8f9f5;border:1px solid #e0e6dc;border-radius:14px;padding:16px;min-width:0}.household-ranking-card{margin-top:16px;background:#f5f7f2}.ranking-card-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.ranking-card-head h3{font-size:15px;margin:0}.ranking-card-head span{font-size:11px;color:#77816f;font-weight:650}@media(max-width:700px){.individual-rankings{grid-template-columns:1fr}}
