@@ -127,3 +127,6 @@
 
 /* Shopping list item-level overrides */
 .shopping-item-action{align-items:flex-start}.shopping-item-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:7px}.shopping-item-actions button{font-size:10px;padding:6px 9px;border-radius:8px}.shopping-item-actions .text-action{background:transparent;border:1px solid #dce3d8;color:#65745e;font-weight:700;cursor:pointer}.shopping-item-actions .text-action:hover{background:#f0f4ed}.shopping-item-action>span{flex:1}
+
+/* Defer an adaptive-comparison item to next year's shopping tier */
+.choice-option{display:flex;flex-direction:column;gap:8px;min-width:0}.choice-option .choicecard{width:100%;height:100%}.defer-next-year{align-self:stretch;border:1px solid #dce3d8;border-radius:9px;padding:9px 10px;background:#f7f9f5;color:#66745f;font-size:11px;font-weight:750;cursor:pointer}.defer-next-year:hover{background:#edf2e9;border-color:#bdcbb7}.defer-next-year:disabled{opacity:.55;cursor:not-allowed}
