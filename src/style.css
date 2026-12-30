@@ -144,3 +144,5 @@
 .comparison-sequence-note{grid-column:1/-1;font-size:12px;line-height:1.35;color:#81897d;letter-spacing:.01em;margin-top:-5px;padding-left:2px}.batch-progress-track{height:7px;background:#e7ebe4;border-radius:99px;overflow:hidden;margin:10px 0 8px}.batch-progress-track>span{display:block;height:100%;background:#526b50;border-radius:99px;transition:width .2s ease}.sort-toggle{border:1px solid #dce2d9;background:#f3f6f1;color:#435440;border-radius:9px;padding:8px 12px;font:inherit;font-size:12px;font-weight:650;cursor:pointer;white-space:nowrap}.settled-list>.sectionhead{align-items:center;justify-content:space-between}
 
 .compare-action-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:18px}.compare-action-row .primary{background:#245c46!important;border-color:#245c46!important;color:#fff!important}.compare-action-row .danger{border-color:#a94442!important;color:#a94442!important}
+
+.compare-item-actions{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}.compare-item-actions button{font-size:.78rem;padding:6px 9px}
