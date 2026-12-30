@@ -203,7 +203,9 @@
   .compare-item-actions button{min-width:0;width:100%;padding:9px 7px;font-size:11px;white-space:normal;line-height:1.2}
   .compare-action-row{display:grid;grid-template-columns:1fr;gap:8px;margin-top:14px}
   .compare-action-row button{width:100%;min-width:0;white-space:normal;line-height:1.25;padding:11px 10px}
-  .compare-action-row .danger{font-size:11px}
+  .compare-action-row .primary{order:-1}
+  .compare-action-row .secondary{order:0}
+  .compare-action-row .danger{order:1;font-size:11px}
   .rankings.ranking-page{padding:0}
   .rankings.ranking-page>h2{font-size:21px}
   .rankings.ranking-page>p{font-size:12px;line-height:1.45}
