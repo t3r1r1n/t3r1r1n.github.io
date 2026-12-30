@@ -95,3 +95,7 @@
 .compare-member-track{height:7px;margin-top:9px;border-radius:99px;background:#e9ede6;overflow:hidden}
 .compare-member-track i{display:block;height:100%;border-radius:inherit;background:#66865f;transition:width .2s ease}
 @media(max-width:620px){.compare-member-progress{grid-template-columns:1fr}}
+
+
+/* Clear, prominent payment status toggle for one-time expenses */
+.payment-toggle{display:flex;align-items:center;gap:13px;padding:13px 15px;border:1px solid #d9ded4;border-radius:12px;background:#f8f9f6;cursor:pointer;min-height:66px}.payment-toggle input{position:absolute;opacity:0;width:1px;height:1px}.payment-switch{position:relative;display:inline-block;flex:0 0 48px;width:48px;height:28px;border-radius:20px;background:#c8cdc4;transition:background .18s}.payment-switch:after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:white;box-shadow:0 1px 3px #0003;transition:transform .18s}.payment-toggle.is-paid{border-color:#9bb99a;background:#eff6ed}.payment-toggle.is-paid .payment-switch{background:#426b3e}.payment-toggle.is-paid .payment-switch:after{transform:translateX(20px)}.payment-toggle-copy{display:flex;flex-direction:column;gap:3px}.payment-toggle-copy strong{font-size:14px;color:#30382e}.payment-toggle-copy small{font-size:11px;color:#777f73}.payment-toggle:focus-within{outline:2px solid #718b68;outline-offset:2px}
