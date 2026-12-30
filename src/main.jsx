@@ -5,7 +5,7 @@ import "./style.css";
 
 const supabase = createClient("https://cocnjidqlsyyydsznyvi.supabase.co", "sb_publishable_dLM_10tw6whwGc8HaXlPOQ_j90-UeY6");
 function App(){
- const [session,setSession]=useState(null),[email,setEmail]=useState(""),[busy,setBusy]=useState(false),[message,setMessage]=useState(""),[name,setName]=useState("Mira"),[invite,setInvite]=useState(""),[member,setMember]=useState(null);
+ const [session,setSession]=useState(null),[email,setEmail]=useState(""),[busy,setBusy]=useState(false),[message,setMessage]=useState(""),[name,setName]=useState("Mira"),[invite,setInvite]=useState(""),[joinCode,setJoinCode]=useState(""),[member,setMember]=useState(null);
  useEffect(()=>{supabase.auth.getSession().then(({data})=>setSession(data.session));const {data:{subscription}}=supabase.auth.onAuthStateChange((_e,s)=>{setSession(s);setMember(null)});return()=>subscription.unsubscribe()},[]);
  useEffect(()=>{if(session) supabase.from("household_members").select("id,display_name,household_id").eq("user_id",session.user.id).eq("is_active",true).maybeSingle().then(({data,error})=>{if(error)setMessage(error.message);setMember(data||null)})},[session]);
  async function sendLink(e){e.preventDefault();setBusy(true);setMessage("");const {error}=await supabase.auth.signInWithOtp({email,options:{emailRedirectTo:window.location.origin}});setMessage(error?error.message:"Magic link sent. Check your inbox, then open the link on this device.");setBusy(false)}
