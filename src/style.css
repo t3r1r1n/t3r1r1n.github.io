@@ -166,3 +166,11 @@
 .comparison-group-card-foot{display:flex;justify-content:flex-end;align-items:center;gap:12px;margin-top:12px}.comparison-group-card-foot button{margin:0}.comparison-group-card-foot .group-dissolve-button{background:#fbe9e7!important;border:1px solid #e7b7b1!important;color:#a83227!important}.comparison-group-card-foot .group-dissolve-button:hover{background:#f6d8d4!important}
 
 .comparison-group-overlay{z-index:10000;pointer-events:auto}.comparison-group-overlay .comparison-group-dialog{position:relative;z-index:10001;pointer-events:auto}.object-header-actions .group-open-button{position:relative;z-index:1;pointer-events:auto}.comparison-group-card-foot button{position:relative;z-index:1;pointer-events:auto}
+
+/* Inline editing for items inside created comparison groups */
+.comparison-group-price-edit{border:0;background:transparent;color:inherit;font:inherit;font-weight:700;white-space:nowrap;padding:5px 8px;border-radius:7px;cursor:pointer}
+.comparison-group-price-edit:hover,.comparison-group-price-edit:focus-visible{background:#eef3ef;color:#245c46;outline:2px solid #b9cbbf;outline-offset:1px}
+.comparison-group-inline-edit{display:flex!important;flex:1;flex-direction:row!important;flex-wrap:wrap;gap:8px;min-width:0}
+.comparison-group-inline-edit input{min-width:0;flex:1 1 150px;width:100%;padding:8px 10px;border:1px solid #cfd6cf;border-radius:8px;font:inherit}
+.comparison-group-inline-actions{display:flex!important;flex-direction:row!important;align-items:center;gap:8px;white-space:nowrap}
+@media(max-width:600px){.comparison-group-component{align-items:flex-start;flex-wrap:wrap}.comparison-group-inline-edit{width:100%}.comparison-group-inline-actions{margin-left:auto}}
