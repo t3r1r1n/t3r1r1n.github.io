@@ -237,3 +237,19 @@
 .shopping-export-actions button{font-size:11px;padding:9px 12px}
 
 .add-to-cart-button{background:#7b263a!important;color:#fff!important;border:1px solid #7b263a!important;border-radius:8px;padding:9px 13px;font-weight:700;cursor:pointer}.add-to-cart-button:disabled{opacity:.55;cursor:not-allowed}.cart-entry-list{display:grid;gap:12px;margin-top:16px}.cart-entry{border:1px solid var(--border,#ddd);border-radius:12px;padding:14px;background:var(--panel,#fff)}.cart-entry-head{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}.cart-entry-head>div{display:grid;gap:5px}.cart-entry-head small{color:var(--muted,#777)}.cart-schedule-fields{display:flex;gap:12px;margin-top:14px;flex-wrap:wrap}.cart-schedule-fields label{display:grid;gap:6px;min-width:145px;font-size:13px;font-weight:600}.cart-schedule-fields input,.cart-schedule-fields select{min-height:40px;padding:8px;border:1px solid var(--border,#ccc);border-radius:7px;background:var(--surface,#fff);color:inherit}.cart-finalize-bar{position:sticky;bottom:10px;margin-top:18px;padding:14px;border:1px solid var(--border,#ccc);border-radius:12px;background:var(--panel,#fff);display:flex;justify-content:space-between;align-items:center;gap:12px}.finalize-cart-button{background:#7b263a;color:#fff;border:0;border-radius:8px;padding:12px 18px;font-weight:750;cursor:pointer}.finalize-cart-button:disabled{opacity:.5;cursor:not-allowed}
+
+/* Compact, single-row priority controls in Shopping List */
+.shopping-item-actions{display:flex!important;flex-direction:row!important;flex-wrap:nowrap!important;align-items:center;gap:5px;overflow-x:auto;max-width:100%;padding:5px 0 7px;scrollbar-width:thin;-webkit-overflow-scrolling:touch}
+.shopping-item-actions .priority-move-button{flex:0 0 auto;white-space:nowrap;border:1px solid #d7d0c9;border-radius:7px;background:#f8f6f3;color:#4a4140;font-size:11px;line-height:1.15;font-weight:650;padding:7px 9px;min-height:32px;cursor:pointer}
+.shopping-item-actions .priority-move-button:hover,.shopping-item-actions .priority-move-button:focus-visible{background:#eee4e5;border-color:#7b263a;color:#7b263a;outline-offset:1px}
+.shopping-item-actions .priority-move-button:disabled{opacity:.5;cursor:not-allowed}
+.shopping-item-actions .add-to-cart-button{flex:0 0 auto;white-space:nowrap;min-height:32px;padding:7px 10px;font-size:11px}
+.shopping-item-actions .text-action{flex:0 0 auto;white-space:nowrap;font-size:11px;padding:6px 8px}
+@media(max-width:640px){
+ .shopping-item{display:flex;flex-direction:column;align-items:stretch;gap:6px;padding:11px 0}
+ .shopping-item>span{min-width:0;width:100%;display:flex;flex-direction:column;gap:5px}
+ .shopping-item> b{align-self:flex-end;font-size:12px}
+ .shopping-item-actions{width:100%;gap:5px;margin-top:3px}
+ .shopping-item-actions .priority-move-button{font-size:10px;padding:7px 8px;min-height:31px}
+ .shopping-item-actions .add-to-cart-button,.shopping-item-actions .text-action{font-size:10px;padding:7px 8px;min-height:31px}
+}
